@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.6 - 2026-10-05
+
+- Align Portal catalogue with ChronoView Admin; clearly mark signing pending and withhold unverified APK download metadata.
+
+
 All notable changes to Releases are documented here.
 
 ## [0.1.5] - 2026-10-01

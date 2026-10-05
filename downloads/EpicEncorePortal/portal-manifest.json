@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-01",
+  "updatedAt": "2026-10-05",
   "portalVersion": "2.0.2",
   "featuredAppId": "openrouter-monitor",
   "apps": [
@@ -64,7 +64,7 @@
       "downloadUrl": "https://github.com/zacaracaz/Releases/releases/download/portal-v2.0.1/TripTrivia-0.7.2.apk",
       "accentColor": "#F97316",
       "summary": "Road trip geolocation trivia and family travel quiz. Answer questions about towns, landmarks, and Australian history as you drive past them.",
-      "whatsNew": "Full 3,204 offline audio pack — all questions, facts, jokes, prompts & player names generated via free Australian English voice with persistent 500MB cache.",
+      "whatsNew": "Full 3,204 offline audio pack \u2014 all questions, facts, jokes, prompts & player names generated via free Australian English voice with persistent 500MB cache.",
       "features": [
         "GPS-triggered roadside questions",
         "Curated family friendly quiz packs",
@@ -77,27 +77,27 @@
     },
     {
       "id": "chrono-view",
-      "name": "ChronoView",
+      "name": "ChronoView Admin",
       "packageName": "io.epicencore.chronoview",
-      "versionName": "1.4.5",
-      "versionCode": 5,
-      "status": "live",
-      "statusLabel": "LIVE APK",
-      "category": "Education",
-      "fileSize": "10.6 MB",
-      "downloadUrl": "https://github.com/zacaracaz/Releases/releases/download/chronoview-v1.4.5/ChronoView-1.4.5.apk",
+      "versionName": "2.1.1",
+      "versionCode": 8,
+      "status": "coming-soon",
+      "statusLabel": "SIGNING PENDING",
+      "category": "Productivity",
+      "fileSize": "",
+      "downloadUrl": "",
       "accentColor": "#7C3AED",
-      "summary": "Temporal visualizer & interactive timeline explorer. Zoom effortlessly across millennia or drill down into micro-second historical sequences.",
-      "whatsNew": "Version-only update for testing upgrades through EpicEncore Portal.",
+      "summary": "Native computer activity and administration with EpicEncore Login. No phone activity recording.",
+      "whatsNew": "Native account-isolated activity, fleet controls and trusted update checking. Signed release pending.",
       "features": [
-        "Smooth non-linear time navigation",
-        "Interactive historical timeline layers",
-        "Rich multimedia historical records",
-        "Custom epoch bookmarking"
+        "Computer activity timelines",
+        "Account-isolated fleet administration",
+        "EpicEncore browser login and revocable sessions",
+        "Updates through EpicEncore Portal"
       ],
       "iconName": "time",
-      "sha256": "8380e1711ea7027e9abe62bf6a0d7d4a3ae9bebd1aeaaed951989f86e3aede40",
-      "signingCertificateSha256": "19d0742454f2c03692b9037b7ddb979b0d165a0abc109ef135da8d756f361590"
+      "sha256": "",
+      "signingCertificateSha256": ""
     },
     {
       "id": "cards-here",
