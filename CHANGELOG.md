@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.8 - 2026-12-23
+
+- Publish TripTrivia Android 3.3.2 fixing hands-free microphone recognition on Samsung Fold 8 and adding a live Home mic status pill.
+
 ## 0.1.7 - 2026-12-23
 
 - Publish TripTrivia Android 3.3.0 with over-the-air Content & Recordings downloader (all Ella & Cooper AU recordings, questions, and prompts without updating the APK).

@@ -21,17 +21,17 @@
     {
       "name": "TripTrivia",
       "description": "Audio-first road trip trivia with a live AI host for the whole family.",
-      "version": "3.3.0",
+      "version": "3.3.2",
       "releaseState": "Alpha",
       "repo": "zacaracaz/TripTrivia",
       "downloads": [
         {
           "platform": "Android",
           "label": "APK",
-          "url": "https://github.com/zacaracaz/Releases/releases/download/triptrivia-v3.3.0/TripTrivia-3.3.0.apk",
+          "url": "https://github.com/zacaracaz/Releases/releases/download/triptrivia-v3.3.2/TripTrivia-3.3.2.apk",
           "size": "321.9 MB",
-          "sha256": "9a8e78dd5fe1982be3f189771d69ca5966359b1c02b67aca23af8e12927f8a65",
-          "note": "v3.3.0: Over-the-air Content & Recordings downloader in Settings (all Ella & Cooper AU recordings, questions, and prompts without updating the APK), Wi-Fi auto-sync, live progress, voice triggers, plus in-app APK updater and 16,868 bundled Marin voice clips."
+          "sha256": "c2dbf03bd95e78b38cb78082875e5cf38604cc7f1f69e9a718f0663136f79fcc",
+          "note": "v3.3.2: Fixes hands-free microphone on Fold 8 (switches to system GoogleTTSRecognitionService with adaptive online/offline fallback, full RecognizerIntent extras, partial-transcript recovery, 140ms teardown gap, Home mic resume + live mic pill, test recording off by default), plus OTA Content & Recordings downloader and 16,868 bundled Marin voice clips."
         }
       ]
     }
