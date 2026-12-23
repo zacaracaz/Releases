@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9 - 2026-12-23
+
+- Publish TripTrivia Android 3.3.3 fixing `GoogleTTSRecognitionService` self-cancelling on Fold 8 by ignoring transient audio focus loss from our own speech recognizer.
+
 ## 0.1.8 - 2026-12-23
 
 - Publish TripTrivia Android 3.3.2 fixing hands-free microphone recognition on Samsung Fold 8 and adding a live Home mic status pill.
