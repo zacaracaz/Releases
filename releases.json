@@ -21,17 +21,17 @@
     {
       "name": "TripTrivia",
       "description": "Audio-first road trip trivia with a live AI host for the whole family.",
-      "version": "3.3.3",
+      "version": "3.3.4",
       "releaseState": "Alpha",
       "repo": "zacaracaz/TripTrivia",
       "downloads": [
         {
           "platform": "Android",
           "label": "APK",
-          "url": "https://github.com/zacaracaz/Releases/releases/download/triptrivia-v3.3.3/TripTrivia-3.3.3.apk",
+          "url": "https://github.com/zacaracaz/Releases/releases/download/triptrivia-v3.3.4/TripTrivia-3.3.4.apk",
           "size": "321.9 MB",
-          "sha256": "5aa654f76ffa2abbcf72b0c6d5bf1d1ed0e6997ef907b94971f413c2e9a035ba",
-          "note": "v3.3.3: Fixes GoogleTTSRecognitionService self-cancelling 26 ms after starting on Fold 8 by ignoring transient audio focus loss while our own speech recognizer is active, plus adaptive online/offline fallback, live Home mic pill, OTA Content & Recordings downloader, and 16,868 bundled Marin voice clips."
+          "sha256": "59cf2c7d885dd4850461e963e262ba7c07ec33fd48ef2e1922fb7698c5954525",
+          "note": "v3.3.4: Disables voice barge-in by default so GoogleTTSRecognitionService never chimes over host speech (tap-to-interrupt stays active; opt-in toggle in Settings), plus the Fold 8 audio-focus mic fix, live Home mic pill, OTA Content & Recordings downloader, and 16,868 bundled Marin voice clips."
         }
       ]
     }

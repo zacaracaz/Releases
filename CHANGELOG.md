@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.10 - 2026-12-23
+
+- Publish TripTrivia Android 3.3.4 disabling voice barge-in by default so `GoogleTTSRecognitionService` never chimes over host speech or self-hears (tap-to-interrupt remains always active).
+
 ## 0.1.9 - 2026-12-23
 
 - Publish TripTrivia Android 3.3.3 fixing `GoogleTTSRecognitionService` self-cancelling on Fold 8 by ignoring transient audio focus loss from our own speech recognizer.
