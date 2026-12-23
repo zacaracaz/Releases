@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7 - 2026-12-23
+
+- Publish TripTrivia Android 3.3.0 with over-the-air Content & Recordings downloader (all Ella & Cooper AU recordings, questions, and prompts without updating the APK).
+
 ## 0.1.6 - 2026-10-05
 
 - Align Portal catalogue with ChronoView Admin; clearly mark signing pending and withhold unverified APK download metadata.
