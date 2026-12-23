@@ -1,5 +1,5 @@
 {
-  "updated": "2026-09-30",
+  "updated": "2026-12-23",
   "projects": [
     {
       "name": "EpicEncore Portal",
@@ -21,17 +21,17 @@
     {
       "name": "TripTrivia",
       "description": "Audio-first road trip trivia with a live AI host for the whole family.",
-      "version": "0.8.3",
+      "version": "3.2.1",
       "releaseState": "Alpha",
       "repo": "zacaracaz/TripTrivia",
       "downloads": [
         {
           "platform": "Android",
           "label": "APK",
-          "url": "https://github.com/zacaracaz/Releases/releases/download/triptrivia-v0.8.3/TripTrivia-0.8.3.apk",
-          "size": "14.2 MB",
-          "sha256": "42ba130812250b781edfd0df7077162e9062afad03857fb99c35d86844946796",
-          "note": "In-app updates now check this catalogue first and verify the APK checksum. Android Auto game screen is for parked use."
+          "url": "https://github.com/zacaracaz/Releases/releases/download/triptrivia-v3.2.1/TripTrivia-3.2.1.apk",
+          "size": "324.9 MB",
+          "sha256": "b602a9e7aef0bef922b310c36230ebd7ae184d837d6d8bea3425cc8bf3c7ec58",
+          "note": "v3.2.1: In-app verified APK updater in Settings, Ella/Cooper host switcher, 16,868 bundled voice clips, 4,317 Wave B + ~4,400 core questions, tap & voice barge-in, quit confirmation, and online feedback sync."
         }
       ]
     }
